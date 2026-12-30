@@ -177,7 +177,7 @@ function Sidebar() {
           关注我们的 GitHub 获取最新技术文章更新。
         </p>
         <Link
-          to="https://github.com/yourusername"
+          to="https://github.com/duskroot"
           className="button button--primary button--block">
           关注 GitHub
         </Link>
