@@ -22,8 +22,8 @@ const config: Config = {
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'facebook', // Usually your GitHub org/user name.
-  projectName: 'docusaurus', // Usually your repo name.
+  organizationName: 'duskroot',
+  projectName: 'my-bloy',
 
   onBrokenLinks: 'throw',
 
@@ -44,7 +44,7 @@ const config: Config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+            'https://github.com/duskroot/my-bloy/tree/main/',
         },
         blog: {
           showReadingTime: true,
@@ -55,7 +55,7 @@ const config: Config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+            'https://github.com/duskroot/my-bloy/tree/main/',
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
@@ -90,7 +90,7 @@ const config: Config = {
           label: '文档',
         },
         {
-          href: 'https://github.com/yourusername',
+          href: 'https://github.com/duskroot',
           label: 'GitHub',
           position: 'right',
         },
@@ -142,15 +142,7 @@ const config: Config = {
           items: [
             {
               label: 'GitHub',
-              href: 'https://github.com/yourusername',
-            },
-            {
-              label: 'Twitter',
-              href: 'https://twitter.com/yourusername',
-            },
-            {
-              label: '知乎',
-              href: 'https://zhihu.com/people/yourusername',
+              href: 'https://github.com/duskroot',
             },
           ],
         },

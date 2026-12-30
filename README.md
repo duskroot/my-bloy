@@ -1,41 +1,29 @@
-# Website
+# 云原生技术分享
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+个人技术博客，主题覆盖 AI、云原生和运维实践。站点基于 [Docusaurus](https://docusaurus.io/) 构建。
 
-## Installation
+线上地址尚未绑定自定义域名，本地预览即可查看内容。
 
-```bash
-yarn
-```
-
-## Local Development
+## 本地开发
 
 ```bash
-yarn start
+npm install
+npm start
 ```
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
+浏览器打开提示地址。文档在 `docs/`，文章在 `blog/`。
 
-## Build
+## 构建
 
 ```bash
-yarn build
+npm run build
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+静态文件输出到 `build/`，可放到任意静态托管服务。
 
-## Deployment
+## 目录
 
-Using SSH:
-
-```bash
-USE_SSH=true yarn deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+- `docs/`：文档
+- `blog/`：博客文章
+- `src/`：首页与样式
+- `docusaurus.config.ts`：站点配置
